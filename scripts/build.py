@@ -261,6 +261,18 @@ NO_CACHE_META = """
 HEAD_OPEN_RE = re.compile(r"(<head[^>]*>)", re.IGNORECASE)
 
 
+def _add_line_breaks(text: str) -> str:
+    """Convert newlines outside textarea elements, preserving their contents."""
+    parts = re.split(
+        r"""(<textarea\b(?:[^>"']|"[^"]*"|'[^']*')*>.*?(?:</textarea\s*>|\Z))""",
+        text, flags=re.IGNORECASE | re.DOTALL,
+    )
+    return "".join(
+        part if i % 2 else part.replace("\n", "<br>")
+        for i, part in enumerate(parts)
+    )
+
+
 def render_entry_block(entry: dict, anchor_id: str, next_anchor: str | None,
                        page_dir: str, root: str = 'docs'):
     """Return HTML snippet for a single entry, including optional extended part.
@@ -274,8 +286,8 @@ def render_entry_block(entry: dict, anchor_id: str, next_anchor: str | None,
     date_str = entry["date_str"].split()[0]
     weekday = "月火水木金土日"[entry["date"].weekday()]
     date_disp = f"{date_str} ({weekday})"
-    body = entry["body"].replace("\n", "<br>")
-    extended = entry["extended"].replace("\n", "<br>")
+    body = _add_line_breaks(entry["body"])
+    extended = _add_line_breaks(entry["extended"])
     title_js = title_raw.replace("\\", "\\\\").replace("'", "\\'")
 
     ext_html = ""
