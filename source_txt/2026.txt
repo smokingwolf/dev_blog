@@ -3269,10 +3269,10 @@ BODY:
 　なので、もっと使いやすい代替手段をご用意することにしました！
 
 
-<a id="2026-11-21-3"></a><h2>【『AA版・架空の妹AI』をカスタム指示で作ろう！】</h2>　こちらはChatGPTのオプション設定の「カスタム指示」に妹を指定して使う方式をご案内！
+<a id="2026-11-21-3"></a><h2>【『AA版・架空の妹AI』をカスタム指示で作ろう！】</h2>　ということで、ChatGPTのオプション設定の「カスタム指示」に妹を指定して使う方式をご案内！
 　つまり妹を皆さまのChatGPTに移植するアイデアです！
 
-　まず使用例がこちらです！　普通にしゃべるだけでこんな感じに出すための方法をご紹介！
+　まず使用例がこちらです！　普通にチャット欄であなたがしゃべるだけで、こんな感じに出せます！
 <span style="color: #64b5f6"><span style="font-size: 80%">（ただし顔グラフィックは出せなくなってしまっていたので、従来のような顔画像ではなくAA（アスキーアート）方式！　画像を表示するよりも手軽！　ちょっと似ていなくても気持ちは伝わります！！　たぶん！！）</span></span>
 　↓
 <img src="../../image/2026/20261121B.png" border="1" style="height:500px;border-radius:8px;" loading="lazy" height="660">
@@ -3346,7 +3346,7 @@ BODY:
 　↓
 <img src="../../image/2026/20261121D.png" border="1" style="height:400px;border-radius:8px;" loading="lazy" height="553">
 
-　<a class="double-link red" target="_blank" href="https://notebook.google.com/notebook/b80465b4-775e-4cf4-82e5-f5583d16e553"><span style="font-size: 150%"><B>Gemini Notebook『ウディタ相談室』を開く</B></a>
+　<a class="double-link red" target="_blank" href="https://notebook.google.com/notebook/b80465b4-775e-4cf4-82e5-f5583d16e553"><span style="font-size: 150%"><B>【Gemini Notebook『ウディタ相談室』を開く】</B></a>
 </span>
 　こちらはウディタ関連の資料を参照しながら、AIに質問できる相談用ノートブックです！
 　マニュアルとパーフェクトガイド、その他資料をセットしてあるので、Geminiさんがちゃんと解釈してくれたらいい感じに教えてくれます！　回答が間違っている可能性は常にあります！
