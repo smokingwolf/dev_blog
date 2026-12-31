@@ -7,7 +7,7 @@ BODY:
 　二年ぶりに喪中じゃなくなったので普通にご挨拶できます！
 
 <div class="toc-box"><ul class="toc-list"><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-1">◆今年の1枚！　ひつじっ子！</a></li><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-2">◆今年の目標　『片道勇者2』開発！</a></li><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-3">◆28周年記念放送しました！</a></li></ul></div>
-<a id="2027-01-02-1"></a><h1>◆今年の年賀絵！　ひつじっ子！</h1>　今年は未（ひつじ）年なのでいつか出すかもしれない羊っ子を一枚！
+<a id="2027-01-02-1"></a><h1>◆今年の年賀絵！ ひつじっ子！</h1>　今年は未（ひつじ）年なのでいつか出すかもしれない羊っ子を一枚！
 <span style="color: #42a5f5"><span style="font-size: 80%">　↓ひつじっ子。意外と作れてないので、こんな半獣っ子もりだくさんゲーを一本くらい作りたいですね。</span></span>
 <img src="../../image/2027/20270101.jpg" border="1" style="height:500px;border-radius:8px;" loading="lazy" height="1000">
 　たぶんウリユっぽい片目隠れ妹系羊っ子。いつか出したい！
