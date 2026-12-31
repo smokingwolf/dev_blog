@@ -1,0 +1,48 @@
+TITLE: 2027年あけまして！　羊！
+CATEGORY: 開発日誌,落書き
+DATE: 2027-01-01 00:00:00
+-----
+BODY:
+&#12288;2027年、あけましておめでとうございます！
+　二年ぶりに喪中じゃなくなったので普通にご挨拶できます！
+
+<div class="toc-box"><ul class="toc-list"><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-1">◆今年の1枚！　ひつじっ子！</a></li><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-2">◆今年の目標　『片道勇者2』開発！</a></li><li class="toc-level1"><a class="double-link g"  target="_top" href="#2027-01-02-3">◆28周年記念放送しました！</a></li></ul></div>
+<a id="2027-01-02-1"></a><h1>◆今年の年賀絵！　ひつじっ子！</h1>　今年は未（ひつじ）年なのでいつか出すかもしれない羊っ子を一枚！
+<span style="color: #42a5f5"><span style="font-size: 80%">　↓ひつじっ子。意外と作れてないので、こんな半獣っ子もりだくさんゲーを一本くらい作りたいですね。</span></span>
+<img src="../../image/2027/20270101.jpg" border="1" style="height:500px;border-radius:8px;" loading="lazy" height="1000">
+　たぶんウリユっぽい片目隠れ妹系羊っ子。いつか出したい！
+
+　なお仮称<B>『シルフェイド幻想譚2』</B>も実はネタだけは温めてます！　一本成立するくらいネタがたまったら作りたいですね。なんとなくループ部分に焦点を当てたRPGになりそうです。
+
+
+<a id="2027-01-02-2"></a><h1>◆今年の目標　『片道勇者2』開発！</h1>　今年は『片道勇者2』ガッツリ開発です！　まずはメインシナリオを完全搭載して、ほかの穴を埋めていく感じで進めていきます！
+<img src="../../image/2027/20270101A.jpg" border="1" style="height:300px;border-radius:8px;" loading="lazy" height="540">
+　シナリオ以外は、これからいっぱい作っていくであろうスキルの紹介などを日誌で紹介していく感じになるかもしれません！
+　システム完成しちゃったら、そのあと紹介する内容ってどんどんなくなっちゃうんですよね、ゲーム開発。
+　何なら今はシステム紹介するだけで誰かに同じものが作られちゃう時代なので、とんでもないんですけども！
+
+
+<a id="2027-01-02-3"></a><h1>◆28周年記念放送しました！</h1>　<span style="color: #42a5f5">↓28周年放送ページ（Youtube）</span>
+<iframe width="500" height="295" src="https://www.youtube.com/embed/tNAUreo9HDE?si=L9RNu_AMH5v1qXWS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+　2026年は風邪で体調を崩すこともなく、無事に12/24に記念放送ができました！　来てくださったみなさま、ありがとうございます！
+　今回も2026年のXの投稿を見ながら1年を振り返っております！　主な話題はこちら！
+
+<span style="color: #d50000"><B>●シル学リファイン版や片道勇者2の開発話
+●ウディタの新機能や終わらないバグ修正の話
+●ウディコンの振り返りとゲームアソビタ開発＆運営の裏話
+●激変したAI事情と、創作やプログラミングでのAIとの付き合い方
+●パズルゲームから学んだ人生論だとか、やる気がなくても活動を続ける秘訣などの人生話
+●健康や日常の話、遊んだゲームやイラストの紹介などなど
+●そして最後には、「架空の妹」追悼の会をしておりました。</B></span>
+
+　今年そんなに活動できてなかったかなあとも思いましたが、終わってみるとネタ量としてはいい感じだったと思います！
+　来年もほどほどにネタが出せるようにがんばっていきたいですね！
+
+<HR>
+　という感じで、今年も一年がんばっていきます！
+　よければ今後とも、ときどき見ていただけますと幸いです！
+-----
+EXTENDED BODY:
+
+-----
+--------
